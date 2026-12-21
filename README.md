@@ -22,6 +22,7 @@ Everything you need is in **[`docs/`](docs/)**, written in plain prose:
 
 | I want to…                        | Read                                                        |
 | --------------------------------- | ----------------------------------------------------------- |
+| Edit text in my browser, no code  | [editing-in-the-browser.md](docs/editing-in-the-browser.md) |
 | Get the site running on my laptop | [running-locally.md](docs/running-locally.md)               |
 | Publish something I have written  | [adding-a-blog-post.md](docs/adding-a-blog-post.md)         |
 | Add a project                     | [adding-a-project.md](docs/adding-a-project.md)             |
@@ -32,6 +33,7 @@ Everything you need is in **[`docs/`](docs/)**, written in plain prose:
 | Get the site online               | [deploying.md](docs/deploying.md)                           |
 | Fix something that is broken      | [troubleshooting.md](docs/troubleshooting.md)               |
 | Know why it was built this way    | [architecture-decisions.md](docs/architecture-decisions.md) |
+| See the list of key decisions     | [decisions-log.md](docs/decisions-log.md)                   |
 | Start adding real material        | [start-populating.md](docs/start-populating.md)             |
 
 ## Quickstart

@@ -42,8 +42,6 @@ until you choose a photograph and
 provide accurate alt text. Contact, affiliation and social links likewise
 need your preferred details before they can be added.
 
-The temporary canonical site address is
-`https://portfolio-site-phi-six-42.vercel.app`. After you buy a domain, change
-`site` in `astro.config.mjs`, the sitemap line in `public/robots.txt`, and
-the domain settings in Vercel together. Check canonical links and the sitemap
-on the newly deployed site before directing visitors there.
+The canonical site address is `https://cdoherty.me`. If the domain ever
+changes, change `site` in `astro.config.mjs`, the sitemap line in
+`public/robots.txt`, and the domain settings in Vercel together.

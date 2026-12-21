@@ -1,0 +1,128 @@
+# .pages.yml — configuration for Pages CMS (https://pagescms.org), the
+# browser editor Cathal uses for small edits. See docs/editing-in-the-browser.md.
+#
+# Rules this file follows (see CLAUDE.md and docs/decisions-log.md):
+#  - Edits are made on the `drafts` branch. Vercel gives that branch a private
+#    preview link; it only reaches the live site when Cathal approves a merge.
+#  - Photos and documents are NOT uploaded here. They go through Claude so
+#    hidden location and author data can be stripped first. Hence no `media`.
+#  - `merge: true` keeps any front-matter keys this file does not list
+#    (heroImage, references, formerTitles, ...) instead of deleting them.
+#  - Field names and allowed values mirror src/content.config.ts. If a schema
+#    changes there, change it here too.
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: about
+    label: About page
+    type: file
+    path: content/pages/about.md
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: title
+        label: Page title
+        type: string
+        required: true
+      - name: summary
+        label: Summary (one sentence; shown in search results and link previews)
+        type: text
+        required: true
+      - name: draft
+        label: Keep hidden (draft)
+        description: Ticked means the page is not published. Untick when it is ready.
+        type: boolean
+        default: true
+      - name: body
+        label: Text
+        type: rich-text
+
+  - name: writing
+    label: Writing
+    type: collection
+    path: content/writing
+    filename: '{primary}.md'
+    exclude: [_fixture-essay-a.md]
+    subfolders: false
+    view:
+      fields: [title, publishedAt, draft]
+      default: { sort: publishedAt, order: desc }
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: summary
+        label: Summary (1-2 sentences)
+        type: text
+        required: true
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options:
+          values: [essay, technical, teaching, research, idea, review]
+      - name: publishedAt
+        label: Date
+        type: date
+        required: true
+      - name: updatedAt
+        label: Last updated (optional)
+        type: date
+        default: ''
+      - name: draft
+        label: Keep hidden (draft)
+        description: Ticked means the piece is not published. Untick when it is ready.
+        type: boolean
+        default: true
+      - name: body
+        label: Text
+        type: rich-text
+
+  - name: projects
+    label: Projects
+    type: collection
+    path: content/projects
+    # Each project is a folder; the folder name is its permanent web address.
+    filename: '{primary}/index.md'
+    view:
+      fields: [title, year, status, draft]
+      default: { sort: year, order: desc }
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: summary
+        label: Summary (1-2 sentences)
+        type: text
+        required: true
+      - name: status
+        label: Status
+        type: select
+        required: true
+        options:
+          values: [taking-off, in-progress, completed, archived]
+      - name: year
+        label: Start year
+        type: number
+        required: true
+      - name: endYear
+        label: End year (optional)
+        type: number
+      - name: featured
+        label: Feature on the home page
+        type: boolean
+        default: false
+      - name: draft
+        label: Keep hidden (draft)
+        description: Ticked means the project is not published. Untick when it is ready.
+        type: boolean
+        default: true
+      - name: body
+        label: Text
+        type: rich-text
