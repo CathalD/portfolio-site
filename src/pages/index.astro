@@ -16,7 +16,7 @@ import Hero from '../components/Hero.astro';
 import Prose from '../components/Prose.astro';
 import WritingCard from '../components/WritingCard.astro';
 import ProjectCard from '../components/ProjectCard.astro';
-import heroImage from '../assets/hero-placeholder.jpg';
+import heroImage from '../assets/hero-fossil-valley.jpg';
 import { getPublished, byDateDesc } from '../lib/content.ts';
 import { readingTime } from '../lib/reading-time.ts';
 import { SITE_TITLE, SITE_DESCRIPTION } from '../lib/site.ts';
@@ -55,13 +55,13 @@ const currentProjects = allProjects
 
 <BaseLayout title={SITE_TITLE} description={SITE_DESCRIPTION} wrapInMain={false}>
   {
-    /* TODO(cathal): replace src/assets/hero-placeholder.jpg with a real
-      landscape photograph, and rewrite imageAlt to describe it. This is an
-      Astro comment, so it is stripped from the built HTML. */
+    /* Hero photograph: Fossil Valley, NWT (Cathal's photo, metadata stripped).
+      Alt text is Cathal's to approve. This is an Astro comment, stripped from
+      the built HTML. */
   }
   <Hero
     image={heroImage}
-    imageAlt="A plain grey-green field, standing in for a landscape photograph."
+    imageAlt="Fossil Valley in the Northwest Territories: grassy hills and a valley under a cloudy sky."
     heading={SITE_TITLE}
     statement={STATEMENT}
     subtitle={SUBTITLE}
