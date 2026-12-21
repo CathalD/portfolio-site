@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfolio-site-phi-six-42.vercel.app/sitemap-index.xml
+Sitemap: https://cdoherty.me/sitemap-index.xml

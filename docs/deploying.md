@@ -23,10 +23,13 @@ signing in to Vercel. An AI session cannot and should not do it.
 
 5. Click **Deploy** and wait a minute or two.
 
-The current temporary address is
-<https://portfolio-site-phi-six-42.vercel.app/>.
+The site lives at <https://cdoherty.me/>. The domain was bought through
+Vercel and its DNS is managed by Vercel, so there is nothing to configure at
+a separate registrar. `www.cdoherty.me` permanently redirects to the bare
+domain. The domain renews automatically each year from the card on the
+Vercel account.
 
-## Pointing a future domain at it
+## Pointing a different domain at it
 
 1. In the Vercel project, go to **Settings → Domains**.
 2. Add the domain you purchased and, if wanted, its `www` version.
@@ -38,8 +41,7 @@ Vercel issues the HTTPS certificate automatically once DNS resolves. There is
 nothing to buy or install.
 
 At the same time, update `site` in `astro.config.mjs` and the `Sitemap` line
-in `public/robots.txt` to the new origin. Until then, both use the Vercel
-address on purpose. Do not change only one of these: canonical URLs, RSS and
+in `public/robots.txt` to the new origin. Do not change only one of these: canonical URLs, RSS and
 the sitemap must agree about the public origin.
 
 ## Publishing after that

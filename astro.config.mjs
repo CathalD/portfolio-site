@@ -60,8 +60,8 @@ function variants(family, weightRange) {
 }
 
 export default defineConfig({
-  // TODO(cathal): replace this origin (and public/robots.txt) after you buy a domain.
-  site: 'https://portfolio-site-phi-six-42.vercel.app',
+  // The live domain. Change together with the Sitemap line in public/robots.txt.
+  site: 'https://cdoherty.me',
 
   integrations: [
     sitemap({

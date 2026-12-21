@@ -11,11 +11,16 @@ are easy to undo by accident because the reason is not visible in the code.
 ## What this is
 
 The personal website and long-term work archive of **Cathal Doherty**, a
-conservation biologist based in Toronto. It currently lives at
-[portfolio-site-phi-six-42.vercel.app](https://portfolio-site-phi-six-42.vercel.app/).
-The final domain has not been purchased. When it is, update the canonical
-origin in `astro.config.mjs` and the sitemap origin in `public/robots.txt`
-together.
+conservation biologist based in Toronto. It lives at
+[cdoherty.me](https://cdoherty.me/) (domain registered through Vercel, DNS on
+Vercel, Vercel project `portfolio-site-3y8x`; `www.cdoherty.me` redirects to
+the bare domain). If the domain ever changes, update the canonical origin in
+`astro.config.mjs` and the sitemap origin in `public/robots.txt` together.
+
+Cathal edits small things in the browser through Pages CMS (`.pages.yml`),
+which saves to the `drafts` branch; nothing reaches `main` (the live site)
+without his explicit approval. See `docs/editing-in-the-browser.md` and the
+running decisions list in `docs/decisions-log.md`.
 
 It is not a portfolio template. It is expected to be maintained for a decade,
 and to be edited primarily through AI assistance rather than by a web
